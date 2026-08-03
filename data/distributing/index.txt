@@ -1,0 +1,8 @@
+Distribuir módulos de Python
+****************************
+
+Nota:
+
+  La información y orientación sobre la distribución de módulos y
+  paquetes de Python se trasladaron a Python Packaging User Guide y al
+  tutorial sobre packaging Python projects.

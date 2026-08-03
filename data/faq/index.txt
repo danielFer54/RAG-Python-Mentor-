@@ -1,0 +1,18 @@
+Preguntas más frecuentes de Python
+**********************************
+
+* Preguntas frecuentes generales sobre Python
+
+* Preguntas frecuentes de programación
+
+* Preguntas frecuentes sobre diseño e historia
+
+* Preguntas frecuentes sobre bibliotecas y extensiones
+
+* Extendiendo/Embebiendo FAQ
+
+* Preguntas frecuentes sobre Python en Windows
+
+* Preguntas frecuentes sobre la Interfaz Gráfica de Usuario (*GUI*)
+
+* "¿Por qué está Python instalado en mi ordenador?" FAQ

@@ -1,0 +1,7 @@
+Pending removal in Python 3.14
+******************************
+
+* El campo "ma_version_tag" en "PyDictObject" para módulos de
+  extensión (**PEP 699**; gh-101193).
+
+* Crear "tipos inmutables" con bases mutables (gh-95388).

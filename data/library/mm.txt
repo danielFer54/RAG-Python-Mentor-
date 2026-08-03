@@ -1,0 +1,15 @@
+Servicios Multimedia
+********************
+
+Los módulos descritos en este capítulo implementan varios algoritmos o
+interfaces que son útiles principalmente para aplicaciones multimedia.
+Su disponibilidad depende de la instalación. He aquí una visión
+general:
+
+* "wave" --- Read and write WAV files
+
+  * Los objetos *Wave_read*
+
+  * Los objetos *Wave_write*
+
+* "colorsys" --- Conversions between color systems

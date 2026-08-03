@@ -1,0 +1,7 @@
+Argument Clinic Cómo Hacerlo
+****************************
+
+Nota:
+
+  La documentación de *Cómo usar Argument Clinic* ha sido trasladado a
+  la Guía de Desarrolladores de Python.

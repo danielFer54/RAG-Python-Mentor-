@@ -1,0 +1,25 @@
+Módulos de programación funcional
+*********************************
+
+Los módulos descritos en este capítulo proporcionan funciones y clases
+que admiten un estilo de programación funcional y operaciones
+generales invocables (*callables*).
+
+En este capítulo se documentan los siguientes módulos:
+
+* "itertools" --- Functions creating iterators for efficient looping
+
+  * Itertool Functions
+
+  * Fórmulas con itertools
+
+* "functools" --- Higher-order functions and operations on callable
+  objects
+
+  * "partial" Objetos
+
+* "operator" --- Standard operators as functions
+
+  * Asignación de operadores a funciones
+
+  * Operadores *In-place*

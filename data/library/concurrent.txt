@@ -1,0 +1,9 @@
+El paquete "concurrent"
+***********************
+
+This package contains the following modules:
+
+* "concurrent.futures" -- Lanzamiento de tareas paralelas
+
+* "concurrent.interpreters" -- Multiple interpreters in the same
+  process
