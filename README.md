@@ -237,4 +237,4 @@ Elimina `vector_db/` y reconstruye la base.
 
 # Autor
 
-Proyecto desarrollado por **Daniel Fernando** como trabajo final del Diplomado en Inteligencia Artificial Generativa.
+Proyecto desarrollado como trabajo final del Diplomado en Inteligencia Artificial Generativa.
