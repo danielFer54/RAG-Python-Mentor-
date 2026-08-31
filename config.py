@@ -28,7 +28,7 @@ EMBEDDING_MODEL = "paraphrase-multilingual-MiniLM-L12-v2"
 # Modelo LLM (OpenRouter)
 LLM_MODEL = os.getenv(
     "LLM_MODEL",
-    "google/gemma-4-26b-a4b-it:free"
+    "nvidia/nemotron-3-ultra-550b-a55b:free"
 )
 
 # ===========================
