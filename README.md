@@ -109,7 +109,7 @@ pip install -r requirements.txt
 Crear un archivo `.env`
 
 ```env
-OPENAI_API_KEY=sk-or-v1-xxxxxxxxxxxxxxxx
+OPENROUTER_API_KEY=sk-or-v1-xxxxxxxxxxxxxxxx
 ```
 
 En `config.py`:
